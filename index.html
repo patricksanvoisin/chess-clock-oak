@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Clock - Oak Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <div id="configPanel" class="panel">
+            <h2 class="oak-text">Configuration</h2>
+            <div class="input-group">
+                <label>Minutes / joueur</label>
+                <input type="number" id="minutesInput" value="10" min="1">
+            </div>
+            <div class="input-group">
+                <label>Incrément (sec)</label>
+                <input type="number" id="incrementInput" value="0" min="0">
+            </div>
+            <button id="startBtn" class="main-btn">DÉMARRER</button>
+        </div>
+
+        <div id="gamePanel" class="panel hidden">
+            <div class="clocks">
+                <div id="player2" class="clock-box top">
+                    <div class="time-display" id="time2">10:00</div>
+                    <span class="player-label">NOIR</span>
+                </div>
+                
+                <div class="controls">
+                    <button id="pauseBtn">PAUSE</button>
+                    <button id="restartBtn">RESTART</button>
+                    <button id="configBtn">CONFIG</button>
+                </div>
+
+                <div id="player1" class="clock-box bottom">
+                    <div class="time-display" id="time1">10:00</div>
+                    <span class="player-label">BLANC</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

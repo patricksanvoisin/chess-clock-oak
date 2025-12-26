@@ -1,0 +1,113 @@
+:root {
+    --oak-light: #b5835a;
+    --oak-medium: #8b5a2b;
+    --oak-dark: #4a2c10;
+    --oak-gradient: linear-gradient(145deg, #a06e42, #6e4626);
+    --wood-grain: repeating-linear-gradient(45deg, rgba(255,255,255, 0.03) 0px, rgba(255,255,255, 0.03) 2px, transparent 2px, transparent 4px);
+    --text-color: #fdf5e6;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle, #3d2616 0%, #1a0f08 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.panel {
+    background: var(--oak-gradient);
+    background-image: var(--wood-grain), var(--oak-gradient);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6), inset 0 2px 5px rgba(255,255,255,0.1);
+    border: 4px solid var(--oak-dark);
+    text-align: center;
+    width: 380px;
+}
+
+.hidden { display: none; }
+
+.clocks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.clock-box {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 35px 10px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 2px solid var(--oak-dark);
+    user-select: none;
+}
+
+.clock-box.active {
+    background: var(--oak-light);
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.3);
+    border-color: #ffd700;
+}
+
+.clock-box.active .time-display {
+    color: var(--oak-dark);
+}
+
+.time-display {
+    font-size: 4.5rem;
+    font-weight: 800;
+    font-family: 'Courier New', monospace;
+    color: var(--text-color);
+}
+
+.player-label {
+    font-weight: bold;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    color: var(--text-color);
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+
+.controls button, .main-btn {
+    background: var(--oak-dark);
+    color: var(--text-color);
+    border: 1px solid var(--oak-light);
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.2s;
+}
+
+.controls button:hover, .main-btn:hover {
+    background: #5d3a1a;
+    transform: translateY(-2px);
+}
+
+.input-group {
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-color);
+}
+
+input {
+    width: 70px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 2px solid var(--oak-dark);
+    background: #fdf5e6;
+    text-align: center;
+    font-weight: bold;
+}
